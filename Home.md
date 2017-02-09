@@ -55,7 +55,7 @@ Assuming we have a variable reference to our concrete repository instance named 
 autos.add(newVehicle, new String() {"Car", "SportsCar"});
 ```
 
-Notice we didn't need to provide the name of the root node.  This is because the database abstraction layer takes care of that automatically.  It uses the name of the class of the object that is being added to the database as the root node, which in this example is _Vehicle_.  Since that was already taken care of, all that was needed was to provide the child node names.
+_Notice we didn't need to provide the name of the root node.  This is because the database abstraction layer takes care of that automatically.  It uses the name of the class of the object that is being added to the database as the root node, which in this example is **Vehicle**.  Since that was already taken care of, all that was needed was to provide the child node names._
 
 ## Searching for records ##
 ## Removing records ##
