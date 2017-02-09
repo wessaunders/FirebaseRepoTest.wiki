@@ -162,7 +162,6 @@ Vehicle
 
 Assuming we want to change the color of our Lamborghini from Yellow to Blue, we could search for it by color and then update it with the following:
 ```
-```
 //Get the results of the initial find into a query
 Task<ArrayList<Vehicle>> findVehicleTask = autos.find(Arrays.asList("Car", "SportsCar", "color"), "Yellow");
 
