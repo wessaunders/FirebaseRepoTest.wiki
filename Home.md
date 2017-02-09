@@ -2,7 +2,7 @@
 For every example listed below, a reference to a concrete repository object is required.  To avoid repetition, it is assumed that these declarations have been made outside of the examples.
 
 ## Adding records ##
-* How do I add a record without any child node levels?
+* **How do I add a record without any child node levels?**  
 Let's assume we want to add a record with a relatively flat layout.  This layout simply has a root node called **_Car_**, and under the root node are each of the individual entries, each with a unique key and other related data.  A graphical representation of this would look something like this: 
 
 ```
@@ -26,7 +26,7 @@ Once our Car has been defined, simply pass it to the add method of the concrete 
 autos.add(newCar);
 ```
 
-* How do I add a record that has child nodes?
+* **How do I add a record that has child nodes?**  
 Now let's assume we want to add a record with a more complicated layout.  This layout has a root node called **_Vehicle_**, and has several second level nodes such as **_Car_**, **_Truck_**, and **_Van_**.  Additionally, under the second level **_Car_** node are several third level nodes, such as **_SportsCar_**, **_FourDoorSedan_**, **_TwoDoorCoupe_**.  Under these third level nodes are each of the individual entries, each with a unique key and other related data.  A graphical representation of this would look something like this: 
 ```
 Vehicle  
